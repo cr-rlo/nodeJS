@@ -1,0 +1,12 @@
+{
+  "watch": ["."],
+  "ext": "js, ts, css",
+  "ignore": [
+    "ignored.js",
+    "*.log",
+    "/temp/*"
+  ],
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
